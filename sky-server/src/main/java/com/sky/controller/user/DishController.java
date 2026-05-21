@@ -27,9 +27,6 @@ public class DishController {
 
     /**
      * 根据分类id查询菜品
-     *
-     * @param categoryId
-     * @return
      */
     @GetMapping("/list")
     @ApiOperation("根据分类id查询菜品")

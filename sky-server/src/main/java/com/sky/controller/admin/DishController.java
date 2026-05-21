@@ -94,12 +94,9 @@ public class DishController {
         return Result.success(dishVO);
     }
 
-    /**
-     * 修改菜品
-     *
-     * @param dishDTO
-     * @return
-     */
+    /*
+    * 修改菜品
+    * */
     @PutMapping
     @ApiOperation("修改菜品")
     public Result update(@RequestBody DishDTO dishDTO) {

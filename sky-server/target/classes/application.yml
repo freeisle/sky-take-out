@@ -61,6 +61,6 @@ sky:
     # notifyUrl: ${sky.wechat.notifyUrl}
     # refundNotifyUrl: ${sky.wechat.refundNotifyUrl}
   shop:
-    address: 北京市海淀区上地十街10号
+
   baidu:
-    ak: your-ak
+
